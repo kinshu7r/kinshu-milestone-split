@@ -1,0 +1,17 @@
+{
+  "total_minor": 10001,
+  "milestones": [
+    {
+      "name": "Deposit",
+      "basis_points": 3333
+    },
+    {
+      "name": "Review",
+      "basis_points": 3333
+    },
+    {
+      "name": "Delivery",
+      "basis_points": 3334
+    }
+  ]
+}
